@@ -1,0 +1,30 @@
+TestID,Page,FilterContext,ExpectedOrRecordedResult,EvidenceStatus
+KPI-DV-001,Executive Overview,Costa Rica,"19,942 attempts; all 4 rates On Target",Screenshot observed
+KPI-DV-002,Executive Overview,Honduras,"19,964 attempts; all 4 rates Critical",Screenshot observed
+KPI-DV-003,Executive Overview,Regional,"100,000 attempts; all 4 rates Warning",Screenshot observed
+KPI-DV-004,Executive Overview,E-commerce,"19,865 attempts; contactless N/A",Screenshot observed
+KPI-DV-005,Executive Overview,Guatemala + Visa + POS + 2025,"4,082 attempts; 93.97% approval; 64.89% contactless",SQL and report screenshots observed
+PP-DV-001,Payment Performance,Regional,"94,088 approved + 4,529 declined + 1,383 errors = 100,000",Screenshot observed
+PP-DV-002,Payment Performance,Honduras,"19,964 total; 17,980 approved; 1,385 declined; 599 errors",Screenshot observed
+PP-DV-003,Payment Performance,Honduras monthly trend,24 months; Jan 2025 91.58%; Dec 2026 91.10%,SQL screenshot and user-confirmed reconciliation
+CA-DV-001,Contactless Adoption,Regional,"75,360 POS; 48,718 contactless; 26,642 non-contactless; 64.65%; gap -5.35 pp",SQL and report screenshots observed
+CA-DV-002,Contactless Adoption,Costa Rica,77.68%; +7.68 pp; green,Screenshot observed
+CA-DV-003,Contactless Adoption,Honduras,49.43%; -20.57 pp; red,Screenshot observed
+CA-DV-004,Contactless Adoption,E-commerce,0 POS; N/A rate/gap; gray,Screenshot observed
+CA-DV-005,Contactless Adoption,Guatemala + Visa + POS + 2025,"3,836 POS; 2,489 contactless; 64.89%; -5.11 pp",Screenshot observed
+CA-SQL-MONTH,Contactless Adoption,Regional monthly trend,24 monthly results,User-confirmed reconciliation; exact monthly table not retained here
+TA-DV-001,Transaction Analysis,Regional,"100,000; USD 16,986,309.52; avg USD 169.86",SQL and report screenshots observed
+TA-DV-002,Transaction Analysis,Approved,"94,088",User reports completed; no separate screenshot here
+TA-DV-003,Transaction Analysis,Declined,"4,529",User reports completed; no separate screenshot here
+TA-DV-004,Transaction Analysis,Technical Error,"1,383",User reports completed; no separate screenshot here
+TA-DV-005,Transaction Analysis,Approved + Contactless,"48,718",User reports completed; no separate screenshot here
+TA-DV-006,Transaction Analysis,E-commerce + CNP,"19,865",User reports completed; no separate screenshot here
+TA-DV-007,Transaction Analysis,Guatemala + Visa + POS + 2025 + Approved + Contactless,"2,489; USD 428,503.36; avg USD 172.16",Report screenshot; export parsed; rebuilt SQL screenshot
+TA-DETAIL,Transaction Analysis,Regional detail sorted by ID,First 11 records match SQL,SQL and report screenshots observed
+NAV-001,All pages,Native navigator,4 visible pages; active button highlighted,Executive screenshot and owner confirmation all four
+REL-001,Technical,Refresh and model integrity,100K unique; 4 active target records; refresh succeeds,PASS — owner confirmed refresh and model checks; reconstructed SQL screenshot confirmed rows/targets
+REL-002,Technical,Boundary and invalid target cases,Expected classifications and N/A,Partial coverage — code/threshold configuration reviewed; N/A scenario observed; exhaustive runtime not recorded
+REL-003,Technical,Timed interaction response,Record actual performance,Not measured
+SQL-REBUILD-001,SQL Server,Fresh validation database,"100,000 unique IDs; 0 invalid rows; 4 active targets",PASS — owner executed both seed scripts and corrected audit; screenshot
+SQL-REBUILD-002,SQL Server,Regional/country/month and six-filter reconciliation,Matches exported data and dashboard values,PASS — owner confirmation and rebuilt SQL screenshot
+DAX-EXPORT-001,Semantic model,INFO.VIEW.MEASURES,36 measures; all exported states Valid,PASS — extracted worksheet inspected; runtime not independently executed

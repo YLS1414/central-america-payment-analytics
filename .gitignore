@@ -1,0 +1,12 @@
+# Local files and credentials
+.env
+.env.*
+*.bak
+*.log
+*.tmp
+*.pbit.tmp
+.DS_Store
+Thumbs.db
+~$*
+archive/
+sql/01-create-and-seed-transactions.sql
